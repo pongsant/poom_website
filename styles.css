@@ -724,6 +724,20 @@ h2 {
   overflow-wrap: anywhere;
 }
 
+.instagram-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--ink);
+  border-radius: 4px;
+  text-decoration: none;
+}
+.instagram-link svg { flex-shrink: 0; }
+.instagram-link:hover { background: rgb(16 16 16 / 6%); }
+.instagram-link:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
 .about-copy p {
   font-size: clamp(1rem, 1.9vw, 1.45rem);
   line-height: 1.65;
