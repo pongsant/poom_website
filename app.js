@@ -502,7 +502,7 @@ renderCatalog();
 renderProject();
 
 function setupBookViewer() {
-  const images = [...document.querySelectorAll(".book-pages > img")];
+  const images = [...document.querySelectorAll(".book-pages > img, .in-ner-photos > img")];
   const photos = images.map((img) => ({ src: img.getAttribute("src"), project: "In-ner" }));
   images.forEach((img, index) => {
     const button = document.createElement("button");
